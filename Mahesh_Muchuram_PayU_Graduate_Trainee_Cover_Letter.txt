@@ -1,0 +1,26 @@
+Mahesh Muchuram
+Email: maheshmuchuram40@gmail.com
+ Phone: +91 8121382966
+Location: India
+Date: November 6, 2025
+
+To,
+The Hiring Manager,
+PayU India
+
+Subject: Application for Graduate Trainee – Associate Integration Engineer
+
+Dear Hiring Manager,
+
+I am writing to express my keen interest in the Graduate Trainee – Associate Integration Engineer position at PayU. With a B.Tech in Computer Science and Engineering (CGPA 8.03) and hands-on experience in Java Full Stack Development, I bring a strong blend of technical expertise, analytical thinking, and a passion for API integration and system troubleshooting that aligns directly with PayU’s innovative and dynamic environment.
+
+Through my Java Full Stack Development Certification at Front Lines Media, I have built a solid foundation in Core & Advanced Java, Spring Boot, RESTful APIs, Hibernate, and Microservices architecture. I have developed and deployed full-stack applications integrating backend APIs, databases (MySQL, H2), and responsive frontends with React.js. My work on projects such as Claim Connect and Med Sync involved API design, debugging, log analysis, and root-cause resolution—skills essential for ensuring seamless merchant integration and system reliability at PayU.
+
+In my previous role as a Java Trainer at Rakshantha Technologies, I learned to communicate complex technical concepts clearly to non-technical audiences, strengthening my customer interaction and technical support skills. Additionally, my internship at Program Master Pvt. Ltd. enhanced my proficiency in analyzing transaction logs, identifying integration errors, and collaborating with development teams to ensure timely resolutions—directly reflecting the responsibilities outlined in your job description.
+
+I am deeply inspired by PayU’s commitment to building secure, scalable payment systems and fostering a culture of inclusion, continuous learning, and innovation. I am confident that my ability to analyze technical issues, provide Level-1 support, and maintain accurate documentation will contribute effectively to the Merchant Integration Team. My goal is to ensure merchants experience smooth onboarding and efficient API integrations through proactive communication and problem-solving.
+
+I would be honored to begin my professional journey with PayU—an organization that leads India’s digital payment ecosystem and empowers millions of businesses. Thank you for considering my application. I look forward to the opportunity to discuss how my background and skills can contribute to PayU’s mission of delivering reliable, high-quality digital financial solutions.
+
+Warm regards,
+Mahesh Muchuram

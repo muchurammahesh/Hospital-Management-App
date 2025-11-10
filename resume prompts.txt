@@ -1,0 +1,58 @@
+I recently graduated (Sep 2019- Mar 2023) from Frontlines Edutech University with a Bachelor of Technology degree in Mechatronics/Mechanical Engineering and I'm looking for a job in this field.
+ 
+During my time in college, I was a member of the robotics Club (July 2020- Jan 2023) and took part in creating and implementing successful Robotic Vehicles. I also managed & assisted 100 students by helping them understand the principles behind implementing the Robotic Vehicles.
+
+I also did an internship at FLM Industry (Oct 2022- Mar 2023) where I assisted in developing Electric Motors which led to a 5% increase in sales. 
+
+I have strong Analytical & Leadership Skills, Good Verbal & Written Communication Skills, and the ability to work in a Team Environment. 
+
+My Software Knowledge include: AutoCAD, Python, Eagle, Robotic Operating System (ROS)
+My Software Knowledge include: AutoCAD, Python, Eagle, Robotic Operating System (ROS)
+
+
+I have attached a job description for a Robotics Engineer Role that I'm interested in, and I would like my resume in a Professional & Modern template.
+
+Can you now create a resume that showcases my skills, and unique experiences, while also highlighting my academic achievements and extracurricular activities to be tailored to that job description? 
+
+Can you please create a Cover letter using my resume & the job description I have provided to you?
+
+I want you to act as a resume reviewer. I will provide you with my resume, and kindly provide me with feedback on the following: 
+Is my resume clear?
+Are there any grammatical errors? 
+What else should I add to make my resume more readable? 
+How to make my resume pass through ATS?
+Should I include any numbers? 
+What additional skills or certifications can I add to make my resume stand out in the competition?
+Should I add/replace any keywords from any section? Please suggest industry-specific keywords.
+
+Could you please add relevant achievements to my resume based on the Job description?
+
+Could you please add relevant skills to my resume based on the Job description?
+𝗖𝗵𝗮𝘁 𝗴𝗽𝘁 𝗽𝗿𝗼𝗺𝗽𝘁𝘀 :-
+
+1. INSPIRATION RESUME: This is a resume format and style that I like. Use its structure, tone, and action verbs as a guide.
+
+ 2. TARGET JOB DESCRIPTION: This is the job I am applying for. Tailor the resume to match the keywords and requirements mentioned in this JD.
+
+3. MY PERSONAL DETAILS & EXPERIENCE (RAW): Here is my raw, unedited information. Your job is to rewrite this in a professional way, using the STAR (Situation, Task, Action, Result) method for my experience bullet points. Quantify my achievements wherever possible.
+
+example:- 
+    Name: [Your Name]
+    Contact: [Your Phone | Your Email | Your LinkedIn URL]
+    My Old Experience:
+      Company: ABC Corp, Role: Data Analyst (2020-2023)
+      Nenu team kosam dashboards chesanu.
+      SQL use chesi data techevadini.
+      Data cleaning chesanu.
+    My Projects:
+      Project Name: Sales Dashboard
+      Nenu Tableau and Excel vaadanu. Adi sales chudadaniki help ayindi.
+    My Skills: Python, SQL, Excel, Communication.
+
+Based on all this information, generate a complete resume with the following sections:
+Professional Summary (3-4 lines, tailored to the JD)
+Skills (Categorized into Technical, Tools, etc.)
+Work Experience
+Projects
+Education
+https://www.hireitpeople.com/resume-database/64-java-developers-architects-resumes/116928-java-full-stack-developer-resume-atlanta-georgia

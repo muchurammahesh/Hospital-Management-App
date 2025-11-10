@@ -1,0 +1,40 @@
+MUCHURAM MAHESH
+Full Stack Java Developer
+
+maheshmuchuram40@gmail.com
+8121382966
+https://www.linkedin.com/in/mahesh-muchuram-598574333/
+India
+
+COVER LETTER
+======
+
+Dear Hiring Manager,
+
+I am writing to express my interest in the Java Full Stack Developer role. With a Bachelor of Technology in Computer Science Engineering (IoT & Automation specialization) and hands-on experience in building scalable web applications, I bring strong expertise in Java, Spring Boot, Hibernate, React.js, Microservices, and Cloud/DevOps tools.
+
+Over the past few years, I have delivered multiple full-stack projects that demonstrate my ability to design, build, and deploy end-to-end solutions:
+
+ClaimConnect – Insurance Claim Processing System: Reduced claim approval time by 30% through Spring Boot Microservices, JWT-based security, and React dashboards with inter-service communication using Eureka and Feign.
+MedSync – Hospital Management System: Improved patient record retrieval speed by 40% with optimized MySQL indexing, implemented RBAC with Spring Security + JWT, and developed RESTful APIs with Spring Data JPA.
+ABC Travel Booking System: Built a secure console-based system using Core Java, JDBC, and MySQL, preventing 95% of unauthorized access attempts through validations and account lock features.
+
+
+In addition to project experience, I have completed a Java Full Stack Development program where I gained practical expertise in:
+
+Backend: Spring Boot, Spring Security, Hibernate, REST APIs, Microservices
+Frontend: React.js, JavaScript (ES5/ES6), HTML5, CSS3, Bootstrap
+DevOps & Cloud: AWS, Docker, Jenkins, CI/CD pipelines
+Testing & Tools: JUnit, Mockito, Postman, Git/GitHub, Maven, Tomcat
+
+
+Beyond technical proficiency, I am recognized as a quick learner with an adaptive mindset, eager to take on new challenges and contribute to collaborative Agile/Scrum environments. My focus is on delivering secure, efficient, and user-friendly applications that create real business value.
+
+I would welcome the opportunity to contribute my skills and enthusiasm to your team while continuing to grow as a full-stack professional.
+
+You can also explore my portfolio at muchuram-mahesh-fullstack-portfolio.netlify.app, which highlights my work across backend, frontend, databases, and cloud solutions.
+
+Thank you for considering my application. I look forward to the possibility of contributing to your organization’s success.
+
+Sincerely,Muchuram MaheshJava Full Stack Developer
+

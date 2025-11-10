@@ -1,0 +1,23 @@
+IBM Associate System Engineer – Cover Letter
+
+MUCHURAM MAHESH
+ +91 8121382966 |  maheshmuchuram40@gmail.com
+
+
+Date: [05-11-2025]
+
+Hiring Manager
+IBM India Pvt. Ltd.
+
+Dear Hiring Manager,
+
+I am writing to express my strong interest in the Associate System Engineer (ASE) role at IBM Consulting. As a 2025 B.Tech Computer Science graduate with an 8.03 CGPA, I bring solid programming expertise in Java, Python, and JavaScript, combined with hands-on experience in Spring Boot, React.js, RESTful APIs, and MySQL. My training and project experience have built a strong foundation in the Software Development Life Cycle (SDLC), problem-solving, and application deployment.
+
+During my Java Full Stack Development program at Front Lines Media, I designed and developed several full-stack projects applying SDLC principles from design to testing and deployment. Projects like Claim Connect (an insurance claim platform) and MedSync (a hospital management system) demonstrate my ability to build scalable, secure, and cloud-ready applications using Spring Boot, Hibernate, JWT, and React.js. I’ve also gained hands-on experience with microservices architecture, CI/CD pipelines, Docker, and AWS.
+React.js.
+I admire IBM’s commitment to innovation, integrity, and client success, and I am eager to contribute as part of a team that is driving transformation through AI, hybrid cloud, and emerging technologies. With strong analytical and communication skills, I am confident that I can add value as an Associate System Engineer and grow within IBM’s culture of continuous learning and collaboration.
+
+Thank you for considering my application. I look forward to the opportunity to discuss how my skills and enthusiasm align with IBM’s vision.
+
+Warm regards,
+MUCHURAM MAHESH

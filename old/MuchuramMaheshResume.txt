@@ -1,0 +1,114 @@
+MUCHURAM MAHESH
+Full Stack Java Developer
+
+maheshmuchuram40@gmail.com
+8121382966
+https://www.linkedin.com/in/mahesh-muchuram-598574333
+INDIA
+
+Summary
+======
+Highly skilled and detail-oriented Java Full Stack Developer with expertise in designing, developing, and maintaining scalable web applications. Proficient in Java, Spring Boot, Hibernate, and RESTful APIs on the backend, and adept in modern frontend technologies such as React.js and JavaScript (ES6). Strong knowledge of Microservices architecture, database management with MySQL, and API integrations. Experienced in Agile/Scrum environments with a proven ability to deliver efficient, secure, and high-performing full-stack solutions.
+
+
+Education
+======
+Bachelor of Technology (B. Tech) in Computer Science Engineering (CSE) with Specialization in IoT & Automation (CIA)
+8.03
+Siddartha Institute of Science and Technology
+2021 - 2025
+
+Intermediate (MPC)
+7.1
+Sri sai krupa Junior college, Dharmavaram
+2019 - 2021
+
+Secondary School of Education
+9.2
+S.P.C.S High School, Dharmavaram
+2019
+
+
+PROJECTS
+======
+ClaimConnect – Insurance Claim Processing System
+ - Built an end-to-end insurance claim platform, reducing claim approval time by 30% through automated workflows with Spring Boot Microservices and React, enabling role-based workflows for hospital services, patients, and insurance companies.
+ - Designed modular microservices architecture (hospital, patient, insurance, claim request) with inter-service communication via OpenFeign.
+ - Implemented service discovery (Eureka Server) and Spring Cloud Gateway for secure routing with JWT-based authentication.
+ - Developed a centralized configuration system using Spring Cloud Config Server backed by GitHub repository.
+ - Created an interactive frontend with React, Bootstrap, and Axios, offering role-specific dashboards.
+ - Enforced role-based access control (RBAC) and secured endpoints with Spring Security and JWT.
+ - Integrated MySQL databases with entity mapping, indexing, and optimized queries for claim processing.
+ - Tech Stack: React, Bootstrap, Spring Boot, Spring Cloud (Eureka, Gateway, Config Server), Feign Client, JWT, MySQL.
+
+MedSync – Hospital Management System
+ - Built a hospital management system with secure patient record management and streamlined hospital operations.
+ - Optimized MySQL database design and indexing, improving record retrieval speed by 40%.
+ - Implemented Spring Security with JWT for authentication and RBAC to reduce data entry errors by 25%.
+ - Developed RESTful APIs with Spring Boot and Spring Data JPA, enabling efficient CRUD operations.
+ - Added API documentation with Swagger and integrated SonarQube for code quality and maintainability.
+ - Tech Stack: Java, Spring Boot, Spring Web, Spring Data JPA, Spring Security, JWT, MySQL, H2, Swagger, Lombok, SonarQube, Logger.
+
+ABC – Travel Booking System
+ - Developed a console-based travel booking system for journey planning, trip management, and logistics operations.
+ - Implemented secure admin registration with field validations and an account lock mechanism, preventing 95% of unauthorized access attempts.
+ - Designed booking and rescheduling modules to manage trips without cancellation.
+ - Integrated MySQL with JDBC for persistence and optimized data retrieval using OOP and Collections Framework.
+ - Tech Stack: Core Java, JDBC, MySQL, OOP, Exception Handling, Collections Framework.
+
+
+Skills
+======
+ - Programming Languages: Java(Core & Advanced) | JavaScript (ES5/ES6)
+ - Backend Technologies: Spring Boot | Spring Framework | Hibernate | RESTful APIs
+ - Frontend Technologies: HTML5 | CSS3 | Bootstrap | React.js | JSON
+ - Databases: SQL | MySQL | H2 
+ - Architecture : Microservices | MVC | OOP | JPA | API Gateway
+ - Tools & IDEs: Eclipse | MyEclipse | STS | Maven | Tomcat | Postman | Swagger
+ - Version Control: Git | GitHub | Jenkins | Docker | AWS
+
+
+TRAINING & CERTIFICATIONS
+======
+Java Full-Stack Development Course - Front Lines Media (2024 - 2025)
+
+- Completed Java Full-Stack Development program covering Core Java, Advanced Java, and backend with Spring Boot.
+
+- Hands-on in building and deploying applications using Java, JDBC, Servlets, JSP, RESTful APIs, with JWT Authentication.
+
+- Worked with Spring ecosystem – Spring Boot, Spring Data JPA, Spring Security, Spring Cloud (Eureka, Config Server, API Gateway).
+
+- Implemented Microservices architecture with inter-service communication, service registry, and cloud deployment.
+
+- Used Hibernate ORM with MySQL for entity mapping and HQL/JPA queries, SQL Optimization, Code Quality (SonarQube).
+
+- Frontend: HTML5, CSS3, JavaScript (ES5/ES6), React.js for API integration.
+
+- Practiced build automation and version control using Maven, Apache Tomcat, Git/GitHub, and testing with JUnit, Mockito.
+
+- Cloud & DevOps: Exposure to AWS, Docker, and Jenkins CI/CD pipelines for automated deployment.
+
+Java Full Stack Internship
+
+Java Development: Gained experience building real-time applications; delivered 1 major and 2 mini-projects with 100% test coverage using JUnit & Mockito.
+
+Full-Stack Solutions: Developed applications using Java, Spring Boot, Hibernate, and REST APIs, focusing on scalable backend and web apps.
+
+Microservices & Deployment: Familiar with Microservices architecture, Maven build automation, version control via Git/GitHub, and deployment on Tomcat.
+
+
+STRENGTHS & INTERESTS
+======
+Enthusiastic about learning new things
+
+Quick Learner & Adaptive Mindset
+// import { StrictMode } from 'react'
+// import { createRoot } from 'react-dom/client'
+// import './index.css'
+// import App from './App.jsx'
+
+// createRoot(document.getElementById('root')).render(
+//   <StrictMode>
+//     <App />
+//   </StrictMode>,
+// )
